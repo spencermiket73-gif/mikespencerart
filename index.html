@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mike Spencer | Alt-Country Music</title>
+    <style>
+        body { 
+            margin: 0; 
+            font-family: Arial, sans-serif; 
+            background-color: #0f0a05; 
+            color: #e0d4c0; 
+            text-align: center; 
+            line-height: 1.6;
+        }
+        nav { 
+            background-color: #1c1408; 
+            padding: 15px 0; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+        }
+        nav a { 
+            color: #e0d4c0; 
+            margin: 0 15px; 
+            text-decoration: none; 
+            font-weight: bold; 
+        }
+        nav a:hover { color: #d4a373; }
+        header { 
+            background: url('detour scale.jpeg'); 
+            background-size: cover; 
+            background-position: center;
+            padding: 180px 20px; 
+            color: white; 
+            position: relative;
+        }
+        .header-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+        }
+        .header-overlay img {
+            max-width: 80%;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+        }
+        section { 
+            padding: 60px 20px; 
+            max-width: 1000px; 
+            margin: 0 auto; 
+        }
+        .album-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 20px;
+        }
+        .album {
+            width: 200px;
+            text-align: center;
+        }
+        .album img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.6);
+            transition: transform 0.2s;
+        }
+        .album:hover img {
+            transform: scale(1.08);
+        }
+        .album p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .hook-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 20px;
+        }
+        .hook {
+            width: 280px;
+            text-align: center;
+        }
+        video { 
+            border-radius: 8px; 
+            cursor: pointer; 
+            width: 100%; 
+            max-width: 280px; 
+            display: block; 
+            margin: 0 auto;
+        }
+        .btn, .youtube-btn, .support-btn { 
+            background-color: #8b5a2b; 
+            color: white; 
+            padding: 14px 32px; 
+            text-decoration: none; 
+            border-radius: 6px; 
+            display: inline-block; 
+            margin: 8px; 
+            font-size: 1.1em; 
+        }
+        .youtube-btn { background-color: #c62828; }
+        .support-btn { background-color: #2e7d32; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cancer-journey.html">Wife's Cancer Journey</a>
+        <a href="songs.html">Song Details</a>
+        <a href="#youtube">YouTube</a>
+        <a href="#support">Support</a>
+    </nav>
+
+    <header>
+        <div class="header-overlay">
+            <img src="mike spencer-altcountry.jpg" alt="Mike Spencer">
+        </div>
+    </header>
+
+    <section>
+        <h2>About Mike Spencer</h2>
+        <p>I was raised on hard times — lots of loss, but even more love. Growing up in a small southern Indiana town gave me a distinct accent, one I refused to lose just to fit in. Time has softened some of the edges, but my mind still thinks in small-town vernacular, and that comes through in my music.</p>
+        
+        <p>Most of my songs lean country because that’s the language that feels honest to me. Some are pulled straight from my own life — the beautiful moments and the brutally hard truths. Others are observations of people and the world around me. Either way, I try to cut through the surface and get to what’s really underneath.</p>
+        
+        <p>I don’t claim to have all the answers. None of us really do — we’re all just guessing our way through this life. My hope is that something in these songs resonates with you, makes you feel seen, or sparks a little self-reflection.</p>
+        
+        <p>If a song moves you, even for a moment, then I’ve done what I set out to do.</p>
+        
+        <p>Here’s to guessing right more often than wrong.</p>
+    </section>
+
+    <section>
+        <h2>My Music</h2>
+        <p>Click the covers to listen on Spotify:</p>
+        <div class="album-grid">
+            <a href="https://open.spotify.com/track/1ft2xX5hixdlrm0rjlMtoP?si=671d531c9b2b42c1" target="_blank" class="album">
+                <img src="mylifes-painted.jpg" alt="My Life's Painted">
+                <p>My Life's Painted</p>
+            </a>
+            <a href="https://open.spotify.com/track/7rwKgFpjco3luGvTeuEDft?si=f46db6065f784f24" target="_blank" class="album">
+                <img src="down-a-paddle.jpg" alt="Down A Paddle">
+                <p>Down A Paddle</p>
+            </a>
+            <a href="https://open.spotify.com/track/2hmNZ0jY9CNWLkI3dkvdoW?si=d41eeb3210b243f7" target="_blank" class="album">
+                <img src="loved-being-loved.jpg" alt="Loved Being Loved">
+                <p>Loved Being Loved</p>
+            </a>
+            <a href="https://open.spotify.com/track/5vgCdPUTHusfwHS6ZlO8Zz?si=4a971308ac9f4364" target="_blank" class="album">
+                <img src="super-ordinary-man.jpg" alt="Super Ordinary Man">
+                <p>Super Ordinary Man</p>
+            </a>
+            <a href="https://open.spotify.com/track/5KzNN3CsC7H0LgZM9ysUqT?si=89da2c0e674f4ae5" target="_blank" class="album">
+                <img src="lost-on-her-swerves.jpg" alt="Lost On Her Swerves">
+                <p>Lost On Her Swerves</p>
+            </a>
+            <a href="https://open.spotify.com/track/3QMS5GiILfndW5tzHACKR4?si=66613769ed4040ba" target="_blank" class="album">
+                <img src="and-amen.jpg" alt="And Amen">
+                <p>And Amen</p>
+            </a>
+        </div>
+    </section>
+
+    <section id="youtube">
+        <h2>YouTube Video Hooks</h2>
+        <p>Click any clip to watch the full video</p>
+        
+        <div class="hook-grid">
+            <div class="hook">
+                <video width="100%" muted playsinline onclick="window.open('https://youtu.be/IiPJkt7dvd0', '_blank')">
+                    <source src="MLP hook CC.mp4" type="video/mp4">
+                </video>
+                <p><strong>My Life's Painted</strong></p>
+            </div>
+            
+            <div class="hook">
+                <video width="100%" muted playsinline onclick="window.open('https://youtu.be/dfcLYTgCfaU', '_blank')">
+                    <source src="DAP hook CC.mp4" type="video/mp4">
+                </video>
+                <p><strong>Down A Paddle</strong></p>
+            </div>
+            
+            <div class="hook">
+                <video width="100%" muted playsinline onclick="window.open('https://youtu.be/3E7gDFjEaU8', '_blank')">
+                    <source src="SOM hook CC.mp4" type="video/mp4">
+                </video>
+                <p><strong>Super Ordinary Man</strong></p>
+            </div>
+            
+            <div class="hook">
+                <video width="100%" muted playsinline onclick="window.open('https://youtu.be/1R-adzIPgG8', '_blank')">
+                    <source src="LBL hook CC.mp4" type="video/mp4">
+                </video>
+                <p><strong>Loved Being Loved</strong></p>
+            </div>
+            
+            <div class="hook">
+                <video width="100%" muted playsinline onclick="window.open('https://youtu.be/Qnx17OJaA8Q', '_blank')">
+                    <source src="curves-promo.mp4" type="video/mp4">
+                </video>
+                <p><strong>Lost On Her Swerves</strong></p>
+            </div>
+            
+            <div class="hook">
+                <video width="100%" muted playsinline onclick="window.open('https://youtu.be/6huapyPsaRM?si=OEBtP3coF7xqYrEH', '_blank')">
+                    <source src="and-amen-hook.mp4" type="video/mp4">
+                </video>
+                <p><strong>And Amen</strong></p>
+            </div>    
+        </div>
+    </section>
+
+    <section id="support">
+        <h2>Support the Music & Jennifer’s Fight</h2>
+        <p>If my songs have touched you, any support helps me continue creating and helps with medical expenses during Jennifer’s cancer journey.</p>
+        <br>
+        <a href="https://gofund.me/3cf37d3f4" class="support-btn" target="_blank">Donate on GoFundMe</a>
+    </section>
+
+    <footer style="background-color: #1c1408; padding: 30px 20px; margin-top: 40px; color: #e0d4c0; font-size: 1.05em;">
+        <p><strong>Contact:</strong> <a href="mailto:sassybassymusic@gmail.com" style="color: #ffffff; text-decoration: underline;">SassyBassymusic@gmail.com</a></p>
+    </footer>
+</body>
+</html>
